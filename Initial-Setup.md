@@ -11,9 +11,9 @@ _It's a good idea to always verify that the [FQDN](https://cloudinfrastructurese
 E.g.,_
 * _secure.eveonline.com can probably be trusted._
 * _secure.eveonlinecom.com is not the same website._
-* _secure.eveonline.cheap-isk-now.com is probably __dangerous__!_
+* _secure.eveonline.cheap-isk-now.com is **probably dangerous**!_
 
-_Confirm also that your browser shows the padlock icon at the beginning of the URL to indicate an encrypted connection. _
+_Confirm also that your browser shows the padlock icon at the beginning of the URL to indicate an encrypted connection._
 
 ### Adding ESI Access to a character
 To check on characters added to SMT, click **File** > **Characters**. Characters without ESI access will have a generic greyscale portrait and show as ![Unauthenticated](https://placehold.co/120x20/333333/red?text=Unauthenticated). 
@@ -22,4 +22,4 @@ To check on characters added to SMT, click **File** > **Characters**. Characters
 2. Your browser will open to the ESI access page. Log in with your EVE account details (Read the safety advice above first).
 3. Select the character you wish to add to SMT.
 4. Click **[Authorize]**
-5. In SMT your character's portrait should load (within about 30 seconds) and the status will change to ![Unauthenticated](https://placehold.co/120x20/333333/green?text=Authenticated)
+5. In SMT your character's portrait should load (within about 30 seconds) and the status will change to ![Unauthenticated](https://placehold.co/120x20/333333/green?text=Authenticated).

@@ -1,4 +1,4 @@
 [SMT Wiki](../wiki)
-* [Installation](../Installation)
-* [Jump Bridges](../Jump-Bridges)
-* [Dangerzone](../Dangerzone)
+* [Installation](../wiki/Installation)
+* [Jump Bridges](../wiki/Jump-Bridges)
+* [Dangerzone](../wiki/Dangerzone)

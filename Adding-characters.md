@@ -1,6 +1,4 @@
-# Initial Setup
-
-## Adding your characters
+## Adding characters to SMT or adding ESI access to existing characters. 
 Simply having a character logged in to the EVE Online game client is enough to have them appear in SMT's character window, but to enable access to most of SMT's functionality, you can grant [ESI](https://www.eveonline.com/news/view/introducing-esi) access to SMT, on a each character-by-character basis. 
 
 ### Safe use of your EVE account

@@ -1,0 +1,1 @@
+SMT is maintained by Slazanger and the SMT team. You should only download it here: [https://github.com/Slazanger/SMT](https://github.com/Slazanger/SMT). If you're unsure how to download and install software from Github, check out _Installation_. 
